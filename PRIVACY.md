@@ -1,6 +1,6 @@
 # Privacy Policy — Tortuga
 
-_Last updated: 2026-11-24_
+_Last updated: 2026-12-16_
 
 Tortuga ("the extension") is a browser extension for Chrome and Firefox that
 routes your browser through the Tor network, using the
@@ -56,7 +56,7 @@ The extension requests browser permissions only to provide its features:
 
 ## The Mac app
 
-Tortuga for Mac (on the Mac App Store as "Tortuga: Tor for Mac") runs Tor in
+Tortuga for Mac (on the Mac App Store as "Tortuga: Tor for Your Apps") runs Tor in
 its network extension on your Mac and sends the apps you choose through it.
 
 - **Stored on your Mac, never sent to us:** whether Tor is on, your bridge
